@@ -1,4 +1,4 @@
-# >>> 个人定制直连规则优化版 (Personal Customization) <<<
+# >>> 个人定制规则优化版 (Personal Customization) <<<
 
 # Work
 IP-CIDR,8.213.213.81/32,no-resolve
